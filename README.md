@@ -1,6 +1,6 @@
-# Balaji Fab Tex — React Homepage
+# Balaji Fab Tex — B2B Textile Website
 
-React + Vite frontend for a premium B2B textile manufacturer website.
+React + Vite website for Balaji Fab Tex, a home textile manufacturer in Ghaziabad, India. The site includes WhatsApp catalogue requests, wholesale enquiries and dedicated pages for each product category.
 
 ## Run locally
 1. Install Node.js if needed.
@@ -11,8 +11,10 @@ React + Vite frontend for a premium B2B textile manufacturer website.
 ## Build
 Run `npm run build` to create the production build in `dist/`.
 
-## Brand assets
-The `src/assets/` directory includes the previously created Balaji Fab Tex logos. `public/favicon.png` is a cropped sofa-mark favicon. Replace product photography in `src/main.jsx` with actual product catalogue images when ready.
+## Product pages and catalogue
+- Product category pages are in `products/` and are included as separate static build entries for SEO and direct linking.
+- Product imagery is in `public/images/`.
+- Buyers can request the latest wholesale catalogue through WhatsApp from the website.
 
 ## Contact
-Business contact details, location, hours and the WhatsApp enquiry link are configured in `src/main.jsx`. WhatsApp enquiries open a chat with Balaji Fab Tex at +91 9897525611.
+Business phone numbers, location, hours and WhatsApp enquiry links are configured in `src/main.jsx`. WhatsApp enquiries open a chat with Balaji Fab Tex at +91 96900 11021.
