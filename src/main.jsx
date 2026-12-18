@@ -49,7 +49,7 @@ const collections = [
     title: 'Sofa Covers',
     keyword: 'Sofa cover manufacturers',
     text: 'Living-room textile designs for home furnishing and retail assortments.',
-    image: '/images/Sofa Covers/Chirag.webp',
+    image: '/images/Sofa Covers/Archie.png',
     tag: 'Living room',
     products: [
       { name: 'Archie', image: '/images/Sofa Covers/Archie.png' },
