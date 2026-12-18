@@ -14,7 +14,7 @@ export default defineConfig({
           'sofa-covers',
           'cushion-covers',
           'doormats',
-          'table-covers-runners',
+          'table-covers',
         ].map((slug) => resolve(process.cwd(), `products/${slug}/index.html`)),
       ],
     },
